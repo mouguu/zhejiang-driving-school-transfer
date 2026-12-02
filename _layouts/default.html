@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    body { margin: 0; }
+    main { max-width: 48rem; margin-inline: auto; padding: 2.5rem 1.25rem 4rem; }
+    h1, h2, h3 { line-height: 1.4; }
+    h1 { font-size: clamp(1.9rem, 5.5vw, 2.65rem); margin: 0 0 1.25rem; }
+    h2 { font-size: 1.42rem; margin-top: 2.25rem; padding-top: 1rem; border-top: 1px solid GrayText; }
+    h3 { font-size: 1.12rem; margin-top: 1.6rem; }
+    a { text-underline-offset: 0.2em; }
+    blockquote { margin-inline: 0; padding-inline-start: 1rem; border-inline-start: 3px solid GrayText; }
+    ol, ul { padding-inline-start: 1.7rem; }
+
+    pre, th {
+      background: color-mix(in srgb, CanvasText 6%, Canvas);
+    }
+
+    pre {
+      overflow: auto;
+      padding: 0.75rem 1rem;
+      border-radius: 0.4rem;
+      font-size: 0.875rem;
+    }
+
+    table { display: block; overflow-x: auto; border-collapse: collapse; }
+    th, td { padding: 0.5rem 0.7rem; border: 1px solid GrayText; text-align: start; }
+    td:first-child { min-width: 7.5rem; }
+
+    p:has(> a > img) { margin: 1.5rem 0 0.35rem; text-align: center; }
+    img {
+      display: block;
+      max-inline-size: 100%;
+      max-block-size: min(73vh, 42rem);
+      margin-inline: auto;
+      object-fit: contain;
+      border-radius: 0.45rem;
+    }
+
+    p:has(> a > img) + p {
+      margin-top: 0;
+      font-size: 0.875rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      {{ content }}
+    </article>
+  </main>
+</body>
+</html>

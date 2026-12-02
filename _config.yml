@@ -1,0 +1,5 @@
+lang: zh-CN
+timezone: Asia/Shanghai
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
