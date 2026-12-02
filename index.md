@@ -2,14 +2,15 @@
 layout: default
 title: "2026浙江驾校跨市转学全攻略：科目一考过后温州乐清转杭州萧山（亲身办理记录）"
 description: "C2科目一合格后，温州乐清转杭州萧山的亲身办理记录：先确定新驾校、车管所变更考试地、浙里办温州驾照学考学员注销、驾校审核、新驾校入档、监管资金解冻及合同违约金处理。"
+headline: "2026 浙江驾校"
+headline_detail: "跨市转学全攻略"
+subtitle: "科目一考过后，从温州乐清转到杭州萧山"
+case_dates: "2026年11月30日至12月2日"
+vehicle: "C2 自动挡"
 lang: zh-CN
 date: 2026-12-02
 tags: [浙江驾考, 温州转杭州, 驾校转学, 变更考试地, 学员注销, 驾校退费, 科目一, C2]
 ---
-
-# 2026浙江驾校跨市转学全攻略：科目一考过后温州乐清转杭州萧山
-
-**办理日期：2026年11月30日至12月2日｜车型：C2自动挡**
 
 我在温州乐清考过科目一后，想转到杭州萧山继续学车。原本以为去车管所改一下考试地就行，结果在车管所、驾校、银行和交通运输部门之间来回咨询，折腾了两天才把事情办完。其实流程并不复杂，最关键的是先弄清楚哪一步该先办。
 
@@ -31,28 +32,23 @@ tags: [浙江驾考, 温州转杭州, 驾校转学, 变更考试地, 学员注�
 
 ### 流程简图
 
-```text
-温州通过科目一（科二、科三均为0学时）
-                  ↓
-         确定杭州接收驾校并报名
-                  ↓
-      杭州车管所：办理变更考试地
-                  ↓
-         取得新的学习驾驶证明
-                  ↓
-     将证明提供给温州原驾校
-                  ↓
-  浙里办 → 温州驾照学考 → 学员注销
-                  ↓
-          温州原驾校审核通过
-                  ↓
-       ┌──────────┴──────────┐
-       ↓                     ↓
-杭州新驾校正式入档      原合同费用结算
-正常学习科二、科三      监管资金解冻及核对
-```
+<div class="flow">
+  <ol role="list">
+    <li>温州通过科目一（科二、科三均为0学时）</li>
+    <li>确定杭州接收驾校并报名</li>
+    <li>杭州车管所办理变更考试地</li>
+    <li>取得新的学习驾驶证明</li>
+    <li>将证明提供给温州原驾校</li>
+    <li>浙里办 → 温州驾照学考 → 学员注销</li>
+    <li>温州原驾校审核通过</li>
+  </ol>
+  <div class="flow-outcomes">
+    <p><strong>杭州新驾校正式入档</strong><br>正常学习科二、科三</p>
+    <p><strong>原合同费用结算</strong><br>监管资金解冻及核对</p>
+  </div>
+</div>
 
-**最终结果：**我已经成功把考试地转到杭州，科目一成绩保留，温州原驾校及平台培训备案都已注销。1950元全部解冻，另付500元违约金，净收回1450元。杭州新驾校也已完成入档，接下来可以正常学科二、科三。
+<p class="case-result"><strong>最终结果：</strong>我已经成功把考试地转到杭州，科目一成绩保留，温州原驾校及平台培训备案都已注销。1950元全部解冻，另付500元违约金，净收回1450元。杭州新驾校也已完成入档，接下来可以正常学科二、科三。</p>
 
 ## 二、我的背景与时间线
 
@@ -93,21 +89,21 @@ tags: [浙江驾考, 温州转杭州, 驾校转学, 变更考试地, 学员注�
 - 杭州新驾校：要正式录入培训档案、开始累计学时，需要先解除温州原驾校的培训关系。
 - 温州原驾校：办理培训注销前，需要看到车管所出具的材料，证明考试地已经变更至杭州。
 
-[![杭州驾培系统提示学员已存在于全省学员统一库，需联系温州原驾校处理](./assets/images/hangzhou-enrollment-blocked.webp)](./assets/images/hangzhou-enrollment-blocked.webp)
-
-*杭州新驾校尝试入档时的系统提示，系统仍有温州原驾校的学员记录。*
+<figure class="evidence">
+  <a href="./assets/images/hangzhou-enrollment-blocked.webp"><img src="./assets/images/hangzhou-enrollment-blocked.webp" alt="杭州驾培系统提示学员已存在于全省学员统一库，需联系温州原驾校处理" width="1920" height="1080" loading="lazy" decoding="async"></a>
+  <figcaption>杭州新驾校尝试入档时的系统提示，系统仍有温州原驾校的学员记录。</figcaption>
+</figure>
 
 按第一天得到的解释，流程就变成了：
 
-```text
-车管所要求先完成杭州学时
-          ↓
-杭州驾校需要先解除温州培训备案才能正式入档、计时
-          ↓
-温州驾校要求先提供杭州车管所的考试地变更证明
-          ↓
-再次回到车管所
-```
+<div class="flow">
+  <ol role="list">
+    <li>车管所要求先完成杭州学时</li>
+    <li>杭州驾校需要先解除温州培训备案才能正式入档、计时</li>
+    <li>温州驾校要求先提供杭州车管所的考试地变更证明</li>
+    <li>再次回到车管所</li>
+  </ol>
+</div>
 
 按这个顺序，根本不知道该先办哪一步。我也是因为这个问题反复联系了好几方。
 
@@ -167,9 +163,10 @@ tags: [浙江驾考, 温州转杭州, 驾校转学, 变更考试地, 学员注�
 
 原驾校告诉我，需要支付500元违约金。我翻阅电子培训合同后发现，第十四条第一部分第4款确实规定了500元违约金，涉及科目一培训完成后未在本机构完成实操备案，或无正当理由单方退学的情形。第十六条还涉及变更培训机构的违约责任。
 
-[![温州原驾校电子培训合同第十四条，列明500元违约金及监管账户划转条款](./assets/images/wenzhou-contract-penalty.webp)](./assets/images/wenzhou-contract-penalty.webp)
-
-*温州原驾校合同第十四条第一部分第4款约定从监管账户划转500元。我这次结算时，1950元冻结资金全部解冻，500元另外支付。*
+<figure class="evidence">
+  <a href="./assets/images/wenzhou-contract-penalty.webp"><img src="./assets/images/wenzhou-contract-penalty.webp" alt="温州原驾校电子培训合同第十四条，列明500元违约金及监管账户划转条款" width="941" height="2048" loading="lazy" decoding="async"></a>
+  <figcaption>温州原驾校合同第十四条第一部分第4款约定从监管账户划转500元。我这次结算时，1950元冻结资金全部解冻，500元另外支付。</figcaption>
+</figure>
 
 这不是车管所的考试地变更收费，也不是每个驾校统一收取的费用。具体是否适用、金额是否合理，要结合合同、实际服务及双方协商判断。
 
@@ -224,13 +221,17 @@ tags: [浙江驾考, 温州转杭州, 驾校转学, 变更考试地, 学员注�
 5. 按页面要求提交，出现“提交申请成功，注销流程开始！”即代表申请已提交。
 6. 按原驾校要求将杭州车管所出具的证明提供给原驾校，通知其后台审核；如果页面要求补充材料，则按实际提示操作。我是把证明直接发给原驾校办公室的。
 
-[![浙里办温州驾照学考的我的页面，学车培训区域左下方是学员注销入口](./assets/images/wenzhou-cancellation-menu.webp)](./assets/images/wenzhou-cancellation-menu.webp)
+<div class="evidence-pair">
+<figure class="evidence">
+  <a href="./assets/images/wenzhou-cancellation-menu.webp"><img src="./assets/images/wenzhou-cancellation-menu.webp" alt="浙里办温州驾照学考的我的页面，学车培训区域左下方是学员注销入口" width="941" height="2048" loading="lazy" decoding="async"></a>
+  <figcaption>温州驾照学考「我的」页面，左下方是「学员注销」入口。</figcaption>
+</figure>
 
-*温州驾照学考「我的」页面，左下方是「学员注销」入口。*
-
-[![温州驾照学考注销结算页面，科目二实操、科目三模拟及实操已学学时均为0](./assets/images/wenzhou-training-hours.webp)](./assets/images/wenzhou-training-hours.webp)
-
-*注销确认页显示，科目二实操、科目三模拟与实操已学学时均为0。*
+<figure class="evidence">
+  <a href="./assets/images/wenzhou-training-hours.webp"><img src="./assets/images/wenzhou-training-hours.webp" alt="温州驾照学考注销结算页面，科目二实操、科目三模拟及实操已学学时均为0" width="941" height="2048" loading="lazy" decoding="async"></a>
+  <figcaption>注销确认页显示，科目二实操、科目三模拟与实操已学学时均为0。</figcaption>
+</figure>
+</div>
 
 ### 第四步：让杭州新驾校正式入档
 
@@ -242,9 +243,10 @@ tags: [浙江驾考, 温州转杭州, 驾校转学, 变更考试地, 学员注�
 
 科目一的线下理论培训费用属于正常培训支出，在杭州从科目一开始学习也需要承担相应费用，并不是跨市转学产生的额外成本。具体收费以驾校合同为准。
 
-[![温州原驾校电子培训合同附录中的机动车驾驶培训费用构成明细表](./assets/images/wenzhou-contract-fee-schedule.webp)](./assets/images/wenzhou-contract-fee-schedule.webp)
-
-*温州原驾校合同附录的培训费用明细，对应我原先在温州报名的合同。*
+<figure class="evidence">
+  <a href="./assets/images/wenzhou-contract-fee-schedule.webp"><img src="./assets/images/wenzhou-contract-fee-schedule.webp" alt="温州原驾校电子培训合同附录中的机动车驾驶培训费用构成明细表" width="941" height="2048" loading="lazy" decoding="async"></a>
+  <figcaption>温州原驾校合同附录的培训费用明细，对应我原先在温州报名的合同。</figcaption>
+</figure>
 
 **冻结资金解冻与违约金支付是两件事。** 我这边原驾校审核通过、培训合同解除后，剩余冻结资金立即解冻，可以正常使用。原驾校要求的违约金并没有从冻结资金中直接扣除，而是需要本人另外通过支付宝、微信支付或银行转账等方式，按驾校提供的收款渠道单独支付。其他学员的实际解冻时间及结算方式可能不同，应以合同、平台和银行记录为准。
 
