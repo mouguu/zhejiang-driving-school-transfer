@@ -4,50 +4,87 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
-  <link rel="stylesheet" href="{{ '/assets/article.css' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/images/site-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/article.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
+  {% assign order = '#一先给结论正确顺序是什么' %}
+  {% assign experience = '#三完整办理经历与踩坑复盘' %}
+  {% assign steps = '#四分步实操如何一次把需求说清楚' %}
+  {% assign fees = '#第五步核对退费违约金和转学后的实际成本' %}
+  {% assign questions = '#七faq常见问题' %}
   {% capture contents_links %}
     <ol>
-      <li><a href="#一先给结论正确顺序是什么">办理顺序</a></li>
+      <li><a href="{{ order }}">办理顺序</a></li>
       <li><a href="#二我的背景与时间线">办理时间线</a></li>
-      <li><a href="#三完整办理经历与踩坑复盘">完整办理经历</a></li>
-      <li><a href="#四分步实操如何一次把需求说清楚">分步实操</a></li>
+      <li><a href="{{ experience }}">完整办理经历</a></li>
+      <li><a href="{{ steps }}">分步实操</a></li>
       <li><a href="#五为什么整个过程会这么复杂">流程复盘</a></li>
       <li><a href="#六相关业务科普考试档案培训备案与监管资金">相关业务</a></li>
-      <li><a href="#七faq常见问题">常见问题</a></li>
+      <li><a href="{{ questions }}">常见问题</a></li>
       <li><a href="#八参考资料供读者核对">参考资料</a></li>
       <li><a href="#九最后总结">最后总结</a></li>
     </ol>
   {% endcapture %}
-  <main id="top">
+
+  <header class="site-header" id="top">
+    <div class="frame header-inner">
+      <a class="site-name" href="#top"><strong>浙江驾考</strong><span>转学实录</span></a>
+      <nav class="main-nav" aria-label="快速导航">
+        <a href="{{ order }}">办理流程</a>
+        <a href="{{ experience }}">办理经历</a>
+        <a href="{{ fees }}">退费结算</a>
+        <a href="{{ questions }}">常见问题</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
     <article aria-labelledby="2026浙江驾校跨市转学全攻略科目一考过后温州乐清转杭州萧山">
-      <header class="hero">
-        <div class="frame hero-grid">
+      <div class="frame feature-grid">
+        <header class="hero">
           <div class="hero-copy">
-            <p class="hero-kicker">亲身办理记录</p>
+            <p class="hero-kicker">{{ page.date | date: '%Y' }} / 亲身办理记录</p>
             <h1 id="2026浙江驾校跨市转学全攻略科目一考过后温州乐清转杭州萧山">{{ page.headline | escape }} <span>{{ page.headline_detail | escape }}</span></h1>
             <p class="hero-subtitle">{{ page.subtitle | escape }}</p>
-            <p class="hero-meta">
-              <span>{{ page.case_dates | escape }}</span><span>{{ page.vehicle | escape }}</span>
-            </p>
             <div class="hero-actions">
-              <a class="hero-primary" href="#四分步实操如何一次把需求说清楚">看办理步骤 <span aria-hidden="true">↓</span></a>
-              <a class="hero-secondary" href="#七faq常见问题">常见问题 <span aria-hidden="true">↘</span></a>
+              <a class="hero-primary" href="{{ steps }}">查看办理步骤</a>
+              <a class="hero-secondary" href="{{ fees }}">退费与解冻</a>
             </div>
           </div>
-          <dl class="route">
-            <div class="route-stop">
-              <dt>原考试地</dt>
-              <dd>温州<span>乐清</span></dd>
-            </div>
-            <div class="route-stop">
-              <dt>转入考试地</dt>
-              <dd>杭州<span>萧山</span></dd>
-            </div>
-          </dl>
-        </div>
-      </header>
+          <figure class="hero-photo">
+            <img src="{{ '/assets/images/driving-practice-hero.webp' | relative_url }}" alt="" width="1536" height="1024" fetchpriority="high">
+            <figcaption>练车场示意图</figcaption>
+          </figure>
+        </header>
+        <a class="first-step" href="{{ order }}">
+          <span class="first-step-label">第一步</span>
+          <strong>先确定<span>杭州接收驾校</span></strong>
+          <span class="first-step-detail">报名并取得驾校信息后，再去杭州车管所变更考试地。</span>
+          <span class="first-step-link">查看完整流程</span>
+        </a>
+      </div>
+
+      <div class="case-band">
+        <dl class="frame case-facts" aria-label="办理案例概况">
+          <div>
+            <dt>原考试地</dt>
+            <dd>温州乐清</dd>
+          </div>
+          <div>
+            <dt>转入考试地</dt>
+            <dd>杭州萧山</dd>
+          </div>
+          <div>
+            <dt>准驾车型</dt>
+            <dd>{{ page.vehicle | escape }}</dd>
+          </div>
+          <div>
+            <dt>办理日期</dt>
+            <dd>{{ page.case_dates | escape }}</dd>
+          </div>
+        </dl>
+      </div>
 
       <div class="frame reading-grid">
         <aside class="sidebar">
@@ -63,12 +100,15 @@
 
         <div class="article-content">
           {{ content }}
-          <footer class="article-footer">
-            <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
-          </footer>
         </div>
       </div>
     </article>
   </main>
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <p>浙江驾校跨市转学实录</p>
+      <a href="#top">回到顶部</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -2,10 +2,10 @@
 layout: default
 title: "2026浙江驾校跨市转学全攻略：科目一考过后温州乐清转杭州萧山（亲身办理记录）"
 description: "C2科目一合格后，温州乐清转杭州萧山的亲身办理记录：先确定新驾校、车管所变更考试地、浙里办温州驾照学考学员注销、驾校审核、新驾校入档、监管资金解冻及合同违约金处理。"
-headline: "2026 浙江驾校"
-headline_detail: "跨市转学全攻略"
-subtitle: "科目一考过后，从温州乐清转到杭州萧山"
-case_dates: "2026年11月30日至12月2日"
+headline: "浙江驾校"
+headline_detail: "跨市转学"
+subtitle: "科目一已通过，科二、科三均为 0 学时。"
+case_dates: "11.30–12.02"
 vehicle: "C2 自动挡"
 lang: zh-CN
 date: 2026-12-02
